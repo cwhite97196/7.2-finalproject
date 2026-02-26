@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- Title shown in browser tab -->
+    <title>String Validation</title>
+
+```
+<!-- Link to shared stylesheet used across entire website -->
+<link rel="stylesheet" href="css/style.css">
+```
+
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+
+<!-- GLOBAL NAVIGATION BAR                                 -->
+
+<!-- Appears on every page and links back to landing page  -->
+
+<!-- ===================================================== -->
+
+<!-- ===================================================== -->
+<!-- GLOBAL NAVIGATION BAR                                 -->
+<!-- Links to every page and allows return to landing page -->
+<!-- This navbar is identical on all pages                 -->
+<!-- ===================================================== -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="validation.html">Validation</a>
+    <a href="palindrome.html">Palindrome</a>
+    <a href="boards.html">Objectives</a>
+    <a href="table.html">Table</a>
+    <a href="audio.html">Audio</a>
+    <a href="game.html">Game</a>
+</nav>
+
+<!-- Page heading -->
+
+<header>
+    <h1>Welcome, Share Your Info</h1>
+    <p class="tagline">
+        Combine names, validate length, and reveal a secret.
+    </p>
+</header>
+
+<!-- Main content area -->
+
+<main>
+
+<!-- ================= FORM ================= -->
+
+<!-- User enters name and zip for validation -->
+
+<form id="userForm" novalidate>
+
+```
+<!-- First name input -->
+<label for="firstName">First Name</label>
+<input type="text" id="firstName" maxlength="50" required>
+
+<!-- Last name input -->
+<label for="lastName">Last Name</label>
+<input type="text" id="lastName" maxlength="50" required>
+
+<!-- Zip code input -->
+<label for="zipCode">Zip Code</label>
+<input type="text" id="zipCode" maxlength="5" required>
+
+<!-- Submit button -->
+<button type="submit">Submit</button>
+```
+
+</form>
+
+<!-- Validation messages appear here -->
+
+<div id="message"></div>
+
+<!-- Secret message appears here -->
+
+<div id="secret"></div>
+
+<!-- Link to validation JavaScript -->
+
+<script src="js/validation.js"></script>
+
+</main>
+</body>
+</html>

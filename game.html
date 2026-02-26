@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nubby's Casino</title>
+
+    <!-- Link to global stylesheet used across entire site -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+<!-- GLOBAL NAVIGATION BAR                                 -->
+<!-- Links to every page and allows return to landing page -->
+<!-- This navbar is identical on all pages                 -->
+<!-- ===================================================== -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="validation.html">Validation</a>
+    <a href="palindrome.html">Palindrome</a>
+    <a href="boards.html">Objectives</a>
+    <a href="table.html">Table</a>
+    <a href="audio.html">Audio</a>
+    <a href="game.html">Game</a>
+</nav>
+
+<!-- ============================= -->
+<!-- GAME HEADER -->
+<!-- ============================= -->
+<header>
+    <h1 id="heading">
+        Generate a random number and get closest to 100 without going over!
+    </h1>
+</header>
+
+<!-- Button triggers JavaScript game logic -->
+<button onclick="addRandom()">Add Random Number</button>
+
+<!-- Displays last number rolled -->
+<p id="last">Last number:</p>
+
+<!-- Displays running total -->
+<p id="total">Total:</p>
+
+<!-- Displays win/lose message -->
+<p id="message"></p>
+
+<!-- Link to external JS file inside /js folder -->
+<script src="js/game.js"></script>
+
+</body>
+</html>
